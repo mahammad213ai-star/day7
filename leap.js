@@ -1,0 +1,7 @@
+let Year = 2026
+if (Year % 4 ==0){
+    console.log("Leap Year")
+}
+else{
+    console.log("Not Leap Year")
+}
